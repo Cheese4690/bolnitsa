@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Статьи о здоровье</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Больница - Здоровье</div>
+        <nav>
+            <a href="главная.html">Главная</a>
+            <a href="каталог.html">Каталог</a>
+            <a href="запись.html">Запись</a>
+            <a href="факты.html" class="active">Статьи</a>
+        </nav>
+    </header>
+
+  <main class="container section">
+    <h1>Статьи о здоровье</h1>
+    <div class="cards-grid" id="articles-grid"></div>
+  </main>
+
+  <div class="modal" id="article-modal" hidden>
+    <div class="modal__content">
+      <button class="modal__close" id="modal-close" aria-label="Закрыть">×</button>
+      <div id="article-body"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Больница - Здоровье. Телефон: <a href="tel:+78005553535">8 (800) 555-35-35</a></p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
